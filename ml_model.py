@@ -1,39 +1,45 @@
 # ==================================================
 # 1. IMPORTS
 # ==================================================
+import pandas as pd
 
 # ==================================================
 # 2. DATASET LOADING AND ANALYSIS
 # ==================================================
 
-# ==================================================
-# 3. DATA PREPARATION AND PREPROCESSING
-# ==================================================
+df = pd.read_csv("data/ai_konu_dataset.csv")
 
-# ==================================================
-# 4. TRAINING AND VALIDATION STRATEGY
-# ==================================================
+print(df.head()) #ilk 5 satır
+print("df.shape:\n", df.shape) #satır sütun sayısı
+print("df.columns:\n", df.columns) #sütun isimleri
+print("df.dtypes:\n",df.dtypes) #sütunların veri türlerini gösteriyo
 
-# ==================================================
-# 5. TEXT REPRESENTATIONS
-# ==================================================
+print("\n times every subject is mentioned :\n",df["konu"].value_counts())
 
-# ==================================================
-# 6. CLASSIFICATION METHODS
-# ==================================================
+print("\n missing values: \n",df.isnull().sum()) 
+    #isnull() hangi hücrelerde eksik değer var
+    #sum() her sütundaki eksik değerlerin sayısı
 
-# ==================================================
-# 7. TRAINING AND HYPERPARAMETER TUNING
-# ==================================================
+print("\n number of exact duplicate questions:\n", df["metin"].duplicated().sum())
 
-# ==================================================
-# 8. MODEL COMPARISON AND SELECTION
-# ==================================================
+print("\nAll rows involved in exact duplicates:\n", df[df["metin"].duplicated(keep=False)])
 
-# ==================================================
-# 9. FINAL TRAINING AND MODEL SAVING
-# ==================================================
+word_counts = df["metin"].str.split().str.len()
 
-# ==================================================
-# 10. TOPIC PREDICTION
-# ==================================================
+print("\nQuestion length statistics:\n", word_counts.describe())
+
+label_counts = df.groupby("metin")["konu"].nunique()
+
+conflicting_labels = label_counts[label_counts > 1]
+
+print("\nQuestions with conflicting labels:\n", conflicting_labels)
+
+print("\nNumber of questions with conflicting labels:\n", len(conflicting_labels))
+
+words = df["metin"].str.lower().str.split().explode()
+
+print("\nTotal number of words:\n", len(words))
+
+print("\nNumber of unique words:\n", words.nunique())
+
+print("\n20 most frequent words:\n", words.value_counts().head(20))
