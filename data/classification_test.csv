@@ -1,0 +1,251 @@
+question,topic
+Sınıf etiketi hatalıysa KNN nasıl etkilenir?,machine_learning
+KNN'de eşitlik nasıl bozulur?,machine_learning
+KNN yüksek boyutta neden zorlanır?,machine_learning
+Ev fiyatı tahmininde posta kodu sayısal mı olmalı?,machine_learning
+Kukla değişken tuzağı nasıl önlenir?,machine_learning
+Ridge sabit terimi cezalandırır mı?,machine_learning
+Lasso benzer özelliklerden hangisini seçer?,machine_learning
+Regresyon katsayısının işareti yeni değişkenle neden değişir?,machine_learning
+R² negatif olabilir mi?,machine_learning
+Tam ayrışmada lojistik regresyon katsayıları neden büyür?,machine_learning
+ROC eğrisi eşik seçimine bağlı mı?,machine_learning
+AUC eşitse modeller eşdeğer mi?,machine_learning
+Beş sınıfta sabit tahminin macro recall'ı kaçtır?,machine_learning
+Top-3 doğruluk nasıl sayılır?,machine_learning
+Sabit tahminlerin açıklanan varyansı kaçtır?,machine_learning
+Veri azsa test doğruluğuna güven aralığı nasıl eklerim?,machine_learning
+İki sınıflandırıcı McNemar testiyle karşılaştırılabilir mi?,machine_learning
+Ağaç derinliği eğitim hatasıyla seçilir mi?,machine_learning
+Random forest ağaçlarının korelasyonu neden önemli?,machine_learning
+Regresyon ağaçları ekstrapolasyon yapabilir mi?,machine_learning
+Bir özelliği kopyalamak ağaçtaki önemini nasıl etkiler?,machine_learning
+AdaBoost yanlış etiketlenmiş örneklere neden duyarlı?,machine_learning
+Gradient boosting ikinci ağaca hangi hedefi verir?,machine_learning
+Bagging kararlı bir tahminciye ne kadar katkı sağlar?,machine_learning
+Stacking neden kat dışı tahmin kullanır?,machine_learning
+Binlerce kategoriyi nasıl kodlarım?,machine_learning
+Rastgele kayıp varsayımı nasıl sınanır?,machine_learning
+Medyanla doldurma varyansı küçültür mü?,machine_learning
+Yeni müşteriler eğitim ölçeğine nasıl dönüştürülür?,machine_learning
+PCA eksenleri neden ters dönebilir?,machine_learning
+PCA'dan önce merkezleme şart mı?,machine_learning
+PCA sınıfları ayıran bilgiyi kaybedebilir mi?,machine_learning
+K-means halkalı kümelerde neden zorlanır?,machine_learning
+Küme etiketlerinin sırası önemli mi?,machine_learning
+Silhouette tek kümeyle hesaplanabilir mi?,machine_learning
+Ward yöntemi hangi kümeleri birleştirir?,machine_learning
+DBSCAN farklı yoğunluklardaki kümeleri ayırabilir mi?,machine_learning
+Karışım modelinde iki bileşen aynı ortalamaya sahip olabilir mi?,machine_learning
+SVM destek vektörü silinirse karar sınırı değişir mi?,machine_learning
+RBF'de büyük gamma neyi değiştirir?,machine_learning
+Doğrusal SVM aykırı örneklere duyarlı mı?,machine_learning
+Naive Bayes bağımlı özelliklerle neden aşırı emin olabilir?,machine_learning
+Gaussian Naive Bayes sıfır varyansla çalışır mı?,machine_learning
+Aşırı örnekleme olasılık tahminlerini bozar mı?,machine_learning
+Örnek eklendikçe eğitim hatası neden artabilir?,machine_learning
+Canlı tahminler çevrimdışı sonuçlardan neden sapıyor?,machine_learning
+Dengesiz sınıflarda PR eğrisi neden tercih edilir?,machine_learning
+Tekrarlanan hasta kayıtları modeli nasıl yanlılaştırır?,machine_learning
+Özellik silmek doğruluğu artırabilir mi?,machine_learning
+Karıştırılmış etiketlerle yüksek doğruluk neye işarettir?,machine_learning
+CNN'de ilk filtreler ne öğrenir?,deep_learning
+Adımı bir olan iki 3×3 evrişim kaç pikseli kapsar?,deep_learning
+CNN'de stride artınca ayrıntı kaybı neden olur?,deep_learning
+Dilated convolution parametre sayısını artırır mı?,deep_learning
+Depthwise evrişim kanalları karıştırır mı?,deep_learning
+Pooling yerine adımlı evrişim kullanılabilir mi?,deep_learning
+Max pooling tersinir mi?,deep_learning
+CNN görüntüyü kaydırınca aynı cevabı verir mi?,deep_learning
+Transfer öğrenmede çıkış katmanı neden değiştirilir?,deep_learning
+Nesne algılamada örtüşen kutular nasıl puanlanır?,deep_learning
+U-Net'te encoder özellikleri decoder'a niçin aktarılır?,deep_learning
+Segmentasyonda arka plan baskınsa Dice kullanılır mı?,deep_learning
+Farklı boyuttaki görüntüler tek batch'e nasıl sığar?,deep_learning
+Özdeş başlatılan nöronlar neden farklılaşmaz?,deep_learning
+Sigmoid doygunluğu türevi nasıl etkiler?,deep_learning
+ReLU sıfırda türevlenebilir mi?,deep_learning
+Softmax sabit kaydırmaya duyarlı mı?,deep_learning
+Sıcaklık softmax dağılımını nasıl değiştirir?,deep_learning
+Tek nöronla ikili sınıflandırma mümkün mü?,deep_learning
+PyTorch CrossEntropyLoss katmanına softmax uygulanmış çıktı verilir mi?,deep_learning
+Paylaşılan katmanın gradyanları nasıl toplanır?,deep_learning
+Ara katmanın tensörünü yerinde değiştirmek backpropagation'ı neden bozabilir?,deep_learning
+BatchNorm tek örnekle çalışır mı?,deep_learning
+Dropout ile belirsizlik nasıl ölçülür?,deep_learning
+Layer normalization örneklerin batch sırasına bağlı mı?,deep_learning
+Residual blok kimlik dönüşümünü nasıl öğrenir?,deep_learning
+Derin ağ az parametreli olabilir mi?,deep_learning
+RNN gizli durumu bağımsız diziler arasında taşınmalı mı?,deep_learning
+LSTM hücre durumu ile gizli durum aynı mı?,deep_learning
+GRU'da ayrı hücre durumu var mı?,deep_learning
+Uzun dizilerde RNN neden unutuyor?,deep_learning
+Attention'da Q ve K boyutları neden eşleşmeli?,deep_learning
+Attention başlıkları aynı örüntüyü öğrenebilir mi?,deep_learning
+Konum kodlaması olmadan Transformer kelime sırasını ayırt edebilir mi?,deep_learning
+Çapraz attention anahtarları hangi ağdan alır?,deep_learning
+ViT sınıf token'ı nerede kullanılır?,deep_learning
+Transformer'da ileri besleme katmanı konumlar arasında paylaşılır mı?,deep_learning
+VAE örnekleme sırasında gradyanı nasıl geçirir?,deep_learning
+Denoising autoencoder'ın hedefi temiz görüntü mü?,deep_learning
+Autoencoder darboğazı sıkıştırmayı nasıl belirler?,deep_learning
+GAN'de iki ağ eşzamanlı mı güncellenir?,deep_learning
+Diffusion ağına gürültü düzeyi verilmezse ne olur?,deep_learning
+İki GNN katmanı kaç komşuluk düzeyini görür?,deep_learning
+GNN'de bir düğüm neden kendisine bağlanır?,deep_learning
+Siamese ağda benzemeyen çiftlerin mesafesi nasıl sınırlandırılır?,deep_learning
+Damıtma için öğrenci ağ daha küçük mü olmalı?,deep_learning
+Önceden eğitilmiş bir CNN gri görüntüye nasıl uyarlanır?,deep_learning
+FP16 eğitiminde loss scaling neden gerekli?,deep_learning
+Bir ağı tek batch'e ezberletmek neyi sınar?,deep_learning
+Evrişim ağırlıkları farklı konumlarda neden paylaşılır?,deep_learning
+"“Yüz” hangi anlamda kullanılmış, nasıl anlarım?",nlp
+“Gelecek” sözcüğünün türü bağlamdan nasıl çıkarılır?,nlp
+Türkçede düşen özneler çeviriyi nasıl etkiler?,nlp
+Ek üretiminde ünlü uyumu nasıl modellenir?,nlp
+Birleşik kelimeleri ayırmak arama sonuçlarını etkiler mi?,nlp
+“Dr.” sonrasını cümle sonu saymalı mıyım?,nlp
+Hashtag nasıl sözcüklere ayrılır?,nlp
+BPE ilk birleştirme çiftini nasıl seçer?,nlp
+WordPiece ne zaman [UNK] üretir?,nlp
+Tek harf birkaç token olabilir mi?,nlp
+Türkçe argo ifadeleri standartlaştırınca hangi anlamlar kaybolur?,nlp
+“Hiç fena değil” neden olumlu etiketlenir?,nlp
+Aynı yorumda ürün ve kargo memnuniyeti nasıl ayrılır?,nlp
+Türkçede büyük harf eksikliği NER'i nasıl etkiler?,nlp
+İç içe geçen varlıklar nasıl etiketlenir?,nlp
+Aynı adlı kişileri metinde nasıl ayırt ederiz?,nlp
+Belirsiz zamirler otomatik özeti nasıl yanıltır?,nlp
+Deyimler neden kelimesi kelimesine çevrilemez?,nlp
+Makine çevirisinde sözcük sırası nasıl değerlendirilir?,nlp
+Cinsiyetsiz zamirler çeviride yanlılık yaratır mı?,nlp
+Referans uzunluğu BLEU'yu nasıl etkiler?,nlp
+ROUGE-1 tekrarlı sözcükleri nasıl sayar?,nlp
+Özetteki iki cümlenin gereksiz tekrarını nasıl ölçerim?,nlp
+Kısaltma açılımı belge erişimini bozabilir mi?,nlp
+Her belgede geçen terimin yumuşatmasız log(N/df) değeri kaçtır?,nlp
+Arama sorgusunda tırnak içi ifadeler nasıl işlenir?,nlp
+Yazım önerilerinde sözcük sıklığı nasıl hesaba katılır?,nlp
+Yazım hatası geçerli sözcükse nasıl yakalanır?,nlp
+Bilinmeyen soyadlarını nasıl etiketleriz?,nlp
+Cümle parçalanınca bağımlılık ağacı nasıl etkilenir?,nlp
+Bağımlılık ağacında iki kök olabilir mi?,nlp
+Kelime sırası bozulunca bigram olasılığı nasıl değişir?,nlp
+Karakter modeli boşlukları da tahmin eder mi?,nlp
+Cümle sonu simgesi neden gerekli?,nlp
+Dil modelinde olasılıkların logaritmaları neden toplanır?,nlp
+Zıt anlamlıların vektörleri neden yakın?,nlp
+Word2Vec bağlam penceresini büyütürsem ne değişir?,nlp
+Her sözcüğe tek vektör yeter mi?,nlp
+Alt sözcükler nadir çekimlerin temsilini nasıl etkiler?,nlp
+Sayı değişikliği metinsel çıkarımı bozar mı?,nlp
+Diyalogda kullanıcı önceki isteğini iptal ederse ne saklanmalı?,nlp
+Bir mesajda iki niyet nasıl bulunur?,nlp
+Soru cevaplamada yanıt birden fazla pasajdaysa ne yaparız?,nlp
+WER yüzde yüzü aşabilir mi?,nlp
+Noktalama kaldırılınca soru ile bildirim nasıl ayrılır?,nlp
+Bir alıntıyı kimin söylediğini metinden nasıl çıkarırım?,nlp
+Alfabeler arasında isimler nasıl eşleştirilir?,nlp
+Belge konularına otomatik başlık nasıl verilir?,nlp
+Bag of words hangi cümleleri ayıramaz?,nlp
+İki dilli cümleler nasıl etiketlenir?,nlp
+Sıfır gradyan minimumu garantiler mi?,optimization
+Konveks fonksiyonun birden fazla minimizer'ı olabilir mi?,optimization
+Sıkı konvekslik minimumun varlığını garantiler mi?,optimization
+İki konveks kümenin birleşimi konveks midir?,optimization
+Kısıtlar doğrusal olsa da amaç nonconvex olabilir mi?,optimization
+Gradient descent neden zikzak çizer?,optimization
+Sabit adımlı iniş bir noktadan sonra neden salınır?,optimization
+Azalan adım dizisinin toplamı sonluysa ne olur?,optimization
+Momentum salınımı nasıl etkiler?,optimization
+Nesterov gradyanı hangi noktada hesaplar?,optimization
+Adam ilk adımda yanlılığı nasıl düzeltir?,optimization
+AdaGrad adımı büyüyebilir mi?,optimization
+RMSProp'ta eski gradyanların etkisi nasıl azalır?,optimization
+SGD eyer noktasından kaçabilir mi?,optimization
+Mini-batch büyüyünce gradyan tahmininin varyansı nasıl değişir?,optimization
+Newton yönü daima iniş yönü mü?,optimization
+BFGS güncellemesi ne zaman atlanır?,optimization
+L-BFGS hangi geçmiş vektörleri saklar?,optimization
+Sonlu farklarda adım neden sıfıra yaklaştırılmaz?,optimization
+Bir yönün iniş yönü olduğunu nasıl sınarım?,optimization
+Proximal güncellemede sıfırlanan katsayı canlanabilir mi?,optimization
+Koordinat inişinde değişken sırası sonucu etkiler mi?,optimization
+Sınır optimumunda gradyan sıfır mı?,optimization
+Eşitlik kısıtının Lagrange çarpanı işaretçe serbest mi?,optimization
+KKT koşulları ne zaman yeterli olur?,optimization
+Duality gap sıfıra inerse ne öğreniriz?,optimization
+Dual problem çözümsüzse primal sınırsız olmak zorunda mı?,optimization
+LP'de iki optimal köşe arasındaki doğru parçası da optimal mi?,optimization
+Simplex neden yapay değişken kullanır?,optimization
+Simplex'te mevcut bazı koruyan kâr aralığı nasıl bulunur?,optimization
+Gereksiz kısıtlar optimumu etkiler mi?,optimization
+Çelişen kısıtlardan hangilerinin çıkarılacağını nasıl buluruz?,optimization
+Big-M ne kadar büyük olmalı?,optimization
+İkili değişkenle sabit açılış maliyeti nasıl modellenir?,optimization
+LP'yi yuvarlamak tamsayılı çözüm verir mi?,optimization
+MIP gap nasıl yorumlanır?,optimization
+Ağırlıklı toplam her Pareto çözümünü bulur mu?,optimization
+Hedef programlamada pozitif sapma neyi temsil eder?,optimization
+Atama probleminde iki görev aynı makineye nasıl zorlanır?,optimization
+Doğrusal programda mutlak sapma nasıl modellenir?,optimization
+Taşıma modelinde toplam arz talebi aşarsa ne eklenir?,optimization
+Minimizasyonda Lagrange gevşetmesi hangi yönde sınır verir?,optimization
+Tavlamada sıcaklık sıfıra yaklaşınca ne olur?,optimization
+Genetik algoritmada elitizm çeşitliliği azaltır mı?,optimization
+Genetik çaprazlamada uygunsuz çözümler nasıl onarılır?,optimization
+Parçacık sürüsünde atalet katsayısı neyi değiştirir?,optimization
+Tabu süresi çok uzun tutulursa hangi hamleler kaybolur?,optimization
+Bayesçi optimizasyonda aynı noktayı tekrar ölçmek mantıklı mı?,optimization
+Bayesçi optimizasyonda beklenen iyileşme belirsizlikten nasıl etkilenir?,optimization
+Çelişen amaçlarda baskınlık nasıl sınanır?,optimization
+Ağırlıklı grafikte BFS optimal mi?,search_algorithms
+DFS sonsuz dalda takılır mı?,search_algorithms
+BFS'de komşu sırası yolu değiştirir mi?,search_algorithms
+Derinlik sınırındaki hedef kabul edilir mi?,search_algorithms
+Arama ağacında aynı duruma iki yoldan ulaşılırsa ne değişir?,search_algorithms
+UCS maliyet eşitliğini nasıl bozar?,search_algorithms
+Öncelik kuyruğundaki düğüme ucuz yol bulunursa ne yapılır?,search_algorithms
+A* hedefinde h neden sıfır?,search_algorithms
+A* sezgiseli fazla tahmin ederse hangi garanti kaybolur?,search_algorithms
+Tutarlı sezgiselde f azalabilir mi?,search_algorithms
+İki admissible sezgisel toplanabilir mi?,search_algorithms
+Labirentte duvarları yok saymak geçerli alt sınır verir mi?,search_algorithms
+Çapraz adımlar Manhattan sezgiselini bozabilir mi?,search_algorithms
+15 bulmacasında boş kareyi saymalı mıyım?,search_algorithms
+Bir labirentte ışınlanma noktaları sezgiseli nasıl değiştirir?,search_algorithms
+Greedy best-first search çıkmazda hangi düğüme geçer?,search_algorithms
+Beam genişliği birse hangi aday kalır?,search_algorithms
+RBFS en iyi iki kardeş eşitse nasıl ilerler?,search_algorithms
+IDA* hangi dalları keser?,search_algorithms
+Çift yönlü arama bilinmeyen hedefte çalışır mı?,search_algorithms
+Negatif kenar Dijkstra'yı neden bozar?,search_algorithms
+Yönlü grafikte döngüleri renklendirmeyle nasıl bulurum?,search_algorithms
+UCS ile BFS aynı sırayı ne zaman izler?,search_algorithms
+Floyd-Warshall yolunu nasıl geri kurarım?,search_algorithms
+Bağlı graftan bir köprü silinirse kaç bileşen kalır?,search_algorithms
+Yönsüz DFS'de çapraz kenar olur mu?,search_algorithms
+Kruskal bir kenarın çevrim oluşturduğunu nasıl anlar?,search_algorithms
+En kısa yol ağacı MST olmak zorunda mı?,search_algorithms
+İki farklı topolojik sıranın geçerliliğini nasıl sınarım?,search_algorithms
+İki düğümün aynı güçlü bileşende olduğunu nasıl doğrularız?,search_algorithms
+Euler turunda yönlü dereceler nasıl olmalı?,search_algorithms
+Bipartite eşleştirmede artıran yol nasıl bulunur?,search_algorithms
+Backtracking geri dönerken hangi alanları geri yükler?,search_algorithms
+Sudoku'da tek adaylı hücre neden öncelikli?,search_algorithms
+AC-3 tüm tutarsızlıkları yakalar mı?,search_algorithms
+N vezir aramasında aynalı çözümler nasıl elenir?,search_algorithms
+Minimax derinliği arttıkça hamle neden değişebilir?,search_algorithms
+Alpha-beta minimax sonucunu değiştirir mi?,search_algorithms
+Satrançta ufuk etkisi nasıl azaltılır?,search_algorithms
+MCTS ziyaret edilmemiş hamleye nasıl öncelik verir?,search_algorithms
+Şans düğümü eklenince oyun ağacı nasıl değişir?,search_algorithms
+TSP aramasında ilk şehri sabitlemek optimumu değiştirir mi?,search_algorithms
+İkili aramada üst sınır neden bazen orta indise eşitlenir?,search_algorithms
+Sıralı dizide hedefin öncülünü nasıl bulurum?,search_algorithms
+Trie üzerinde ortak önekli sözcükler nasıl listelenir?,search_algorithms
+KMP tam eşleşmeden sonra örtüşen örüntüyü nasıl bulur?,search_algorithms
+Bloom filter doygunlaşınca hangi hata artar?,search_algorithms
+Hash tablosu büyüyünce neden rehash gerekir?,search_algorithms
+AVL'de ilk dengesiz ata nasıl bulunur?,search_algorithms
+Hareketli engeller arama durumunu nasıl değiştirir?,search_algorithms
