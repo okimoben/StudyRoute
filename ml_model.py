@@ -1,6 +1,8 @@
 
 import pandas as pd
 from pathlib import Path
+import re
+import unicodedata
 
 # 1. Dataset Analysis
 
@@ -87,3 +89,124 @@ print(df[df.duplicated(subset="question", keep=False)].sort_values("group_id").t
 #- keep=False → Tekrar eden soruların ilk örneği dahil tamamını gösteriyor.
 #- groupby("metin") → Soruları metinlerine göre grupluyor.
 #- transform("min") → Aynı sorulara mevcut grup numaralarından en küçüğünü veriyor.
+
+
+
+
+
+
+# 4. Text Normalization
+
+
+def normalize_question(text):
+    # Unicode standardization
+    text = unicodedata.normalize("NFC", str(text))
+
+    # Lowercase conversion
+    text = text.casefold()
+
+    # Remove instruction prefixes at the beginning
+    prefixes = [
+        "please explain",
+        "please describe",
+        "lütfen açıkla",
+        "lütfen açıklar mısın",
+        "explain",
+        "describe",
+        "define",
+        "açıkla",
+        "açıklayınız",
+        "tanımla"
+    ]
+
+    for prefix in prefixes:
+        text = re.sub(
+            rf"^{re.escape(prefix)}\s*[:,]?\s+",
+            "",
+            text
+        )
+
+    # Remove instruction suffixes at the end
+    suffixes = [
+        "please explain",
+        "please describe",
+        "explain",
+        "describe",
+        "açıkla",
+        "açıklayınız",
+        "tanımla"
+    ]
+
+    for suffix in suffixes:
+        text = re.sub(
+            rf"\s+{re.escape(suffix)}[.!?]*$",
+            "",
+            text
+        )
+
+    # Remove punctuation while preserving hyphens
+    text = re.sub(r"[^\w\s-]", "", text)
+
+    # Normalize whitespace
+    text = re.sub(r"\s+", " ", text).strip()
+
+    return text
+
+
+
+# Create normalized question column
+df["normalized_question"] = df["question"].apply(normalize_question)
+
+print("\n--- NORMALIZATION EXAMPLES ---")
+print(
+    df[["question", "normalized_question"]]
+    .head(15)
+    .to_string(index=False)
+)
+
+# Find normalized duplicate candidates
+normalized_duplicates = df[
+    df.duplicated(subset="normalized_question", keep=False)
+].copy()
+
+print("\n--- NORMALIZED DUPLICATE CANDIDATES ---")
+print(
+    normalized_duplicates
+    .sort_values("normalized_question")
+    .to_string(index=False)
+)
+
+# Count new normalized matches
+normalized_group_count_before = df["group_id"].nunique()
+
+
+# Find new matches created by normalization -> Bu kontrol sayesinde Exact Duplicate aşamasında zaten bulunan eşleşmeleri,
+# normalization sayesinde yeni yakaladığımız eşleşmelerden ayırabileceğiz.
+
+new_normalized_matches = (
+    df.groupby("normalized_question")
+    .filter(lambda x: x["question"].nunique() > 1)
+)
+
+print("\n--- NEW NORMALIZATION MATCHES ---")
+
+print(
+    new_normalized_matches[
+        ["question", "normalized_question", "topic", "group_id"]
+    ].sort_values("normalized_question").to_string(index=False)
+)
+
+# Merge groups with identical normalized questions **en küçük mevcut grup numarasını koruyor**
+df["group_id"] = (
+    df.groupby("normalized_question")["group_id"]
+    .transform("min")
+)
+
+print("\n--- GROUPS AFTER NORMALIZATION ---")
+print(df["group_id"].nunique())
+
+print("\n--- NEW GROUPS MERGED ---")
+print(normalized_group_count_before - df["group_id"].nunique())
+
+print("\n--- TOTAL GROUPS MERGED ---")
+print(len(df) - df["group_id"].nunique())
